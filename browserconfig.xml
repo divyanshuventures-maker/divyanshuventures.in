@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<browserconfig>
+
+    <msapplication>
+
+        <tile>
+
+            <square150x150logo src="/favicon/mstile-150x150.png"/>
+
+            <TileColor>#0A2342</TileColor>
+
+        </tile>
+
+    </msapplication>
+
+</browserconfig>

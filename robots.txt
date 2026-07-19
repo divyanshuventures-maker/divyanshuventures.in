@@ -1,0 +1,18 @@
+# =====================================================
+# robots.txt
+# Website: Divyanshu Ventures
+# https://www.divyanshuventures.in
+# =====================================================
+
+User-agent: *
+
+Allow: /
+
+Disallow: /cgi-bin/
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /admin/
+Disallow: /config/
+
+# Sitemap
+Sitemap: https://www.divyanshuventures.in/sitemap.xml

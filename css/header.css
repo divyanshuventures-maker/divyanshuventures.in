@@ -1,0 +1,333 @@
+/* ==========================================================
+   HEADER.CSS
+   Divyanshu Ventures
+==========================================================*/
+
+/*==============================
+HEADER
+==============================*/
+
+.header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    height:90px;
+
+    z-index:1000;
+
+    transition:.4s ease;
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(15,23,42,.06);
+
+}
+
+.header.scrolled{
+
+    height:80px;
+
+    background:#ffffff;
+
+    box-shadow:0 12px 35px rgba(15,23,42,.08);
+
+}
+
+/*==============================
+NAVBAR
+==============================*/
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:100%;
+
+}
+
+/*==============================
+LOGO
+==============================*/
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.logo img{
+
+    height:58px;
+
+    transition:.35s;
+
+}
+
+.header.scrolled .logo img{
+
+    height:50px;
+
+}
+
+/*==============================
+NAVIGATION
+==============================*/
+
+.nav-menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:40px;
+
+}
+
+.nav-menu li{
+
+    position:relative;
+
+}
+
+.nav-menu li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:var(--color-primary);
+
+    font-weight:600;
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+/*==============================
+UNDERLINE
+==============================*/
+
+.nav-menu li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--color-secondary);
+
+    transition:.35s;
+
+}
+
+.nav-menu li:hover>a{
+
+    color:var(--color-secondary);
+
+}
+
+.nav-menu li:hover>a::after{
+
+    width:100%;
+
+}
+
+/*==============================
+ACTIVE
+==============================*/
+
+.nav-menu li a.active{
+
+    color:var(--color-secondary);
+
+}
+
+.nav-menu li a.active::after{
+
+    width:100%;
+
+}
+
+/*==============================
+HEADER BUTTON
+==============================*/
+
+.header .btn-primary{
+
+    height:52px;
+
+    padding:0 28px;
+
+    font-size:15px;
+
+}
+
+/*==============================
+DROPDOWN
+==============================*/
+
+.dropdown{
+
+    position:absolute;
+
+    top:120%;
+
+    left:0;
+
+    width:260px;
+
+    background:#ffffff;
+
+    border-radius:16px;
+
+    box-shadow:0 25px 60px rgba(15,23,42,.12);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:.35s;
+
+    overflow:hidden;
+
+}
+
+.has-dropdown:hover .dropdown{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+.dropdown li{
+
+    width:100%;
+
+}
+
+.dropdown a{
+
+    display:block;
+
+    padding:15px 22px;
+
+    color:var(--color-primary);
+
+    transition:.3s;
+
+}
+
+.dropdown a:hover{
+
+    background:#F8FAFC;
+
+    color:var(--color-secondary);
+
+    padding-left:28px;
+
+}
+
+/*==============================
+MENU TOGGLE
+==============================*/
+
+.menu-toggle{
+
+    width:48px;
+
+    height:48px;
+
+    display:none;
+
+    cursor:pointer;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    gap:6px;
+
+}
+
+.menu-toggle span{
+
+    width:28px;
+
+    height:2px;
+
+    background:var(--color-primary);
+
+    transition:.35s;
+
+}
+
+/*==============================
+HEADER ACTIONS
+==============================*/
+
+.header-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+/*==============================
+STICKY ANIMATION
+==============================*/
+
+@keyframes slideDown{
+
+    from{
+
+        transform:translateY(-100%);
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.header.scrolled{
+
+    animation:slideDown .35s ease;
+
+}

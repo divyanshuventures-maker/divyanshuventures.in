@@ -1,0 +1,347 @@
+/* ==========================================================
+   HERO.CSS
+   Divyanshu Ventures
+==========================================================*/
+
+/*==============================
+HERO SECTION
+==============================*/
+
+.hero{
+
+    position:relative;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:180px 0 120px;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #F8FAFC 0%,
+        #FFFFFF 45%,
+        #EEF4FF 100%
+    );
+
+}
+
+/* Decorative Background */
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:700px;
+
+    height:700px;
+
+    right:-250px;
+
+    top:-220px;
+
+    border-radius:50%;
+
+    background:rgba(200,164,93,.08);
+
+    filter:blur(30px);
+
+}
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    left:-150px;
+
+    bottom:-150px;
+
+    border-radius:50%;
+
+    background:rgba(15,23,42,.05);
+
+}
+
+/*==============================
+LAYOUT
+==============================*/
+
+.hero .container{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:80px;
+
+    align-items:center;
+
+}
+
+/*==============================
+CONTENT
+==============================*/
+
+.hero-content span{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:999px;
+
+    background:rgba(200,164,93,.12);
+
+    color:var(--color-secondary);
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    font-size:.85rem;
+
+    margin-bottom:30px;
+
+}
+
+.hero-content h1{
+
+    font-size:3.5rem;
+
+    line-height:1.1;
+
+    margin-bottom:28px;
+
+    color:var(--color-primary);
+
+}
+
+.hero-content p{
+
+    max-width:620px;
+
+    font-size:1.15rem;
+
+    color:var(--color-text-light);
+
+    margin-bottom:40px;
+
+}
+
+/*==============================
+BUTTONS
+==============================*/
+
+.hero-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+
+    margin-bottom:55px;
+
+}
+
+/*==============================
+METRICS
+==============================*/
+
+.hero-metrics{
+
+    display:flex;
+
+    gap:45px;
+
+    flex-wrap:wrap;
+
+}
+
+.metric h3{
+
+    font-size:2.3rem;
+
+    color:var(--color-secondary);
+
+    margin-bottom:6px;
+
+}
+
+.metric span{
+
+    font-size:.92rem;
+
+    color:var(--color-text-light);
+
+    letter-spacing:.5px;
+
+}
+
+/*==============================
+IMAGE
+==============================*/
+
+.hero-image{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+}
+
+.hero-image img{
+
+    width:100%;
+
+    max-width:620px;
+
+    border-radius:30px;
+
+    box-shadow:0 35px 70px rgba(15,23,42,.18);
+
+    transition:.5s ease;
+
+}
+
+.hero-image img:hover{
+
+    transform:translateY(-10px) scale(1.02);
+
+}
+
+/*==============================
+FLOATING CARD
+==============================*/
+
+.hero-card{
+
+    position:absolute;
+
+    left:-40px;
+
+    bottom:50px;
+
+    background:#FFFFFF;
+
+    padding:22px 28px;
+
+    border-radius:18px;
+
+    box-shadow:0 18px 45px rgba(15,23,42,.12);
+
+    animation:floatCard 4s ease-in-out infinite;
+
+}
+
+.hero-card h4{
+
+    color:var(--color-primary);
+
+    margin-bottom:6px;
+
+}
+
+.hero-card p{
+
+    margin:0;
+
+    font-size:.9rem;
+
+}
+
+/*==============================
+ANIMATION
+==============================*/
+
+@keyframes floatCard{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero-content{
+
+    animation:fadeUp .9s ease;
+
+}
+
+.hero-image{
+
+    animation:fadeLeft 1s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}

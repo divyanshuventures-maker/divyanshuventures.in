@@ -1,0 +1,157 @@
+/* ==========================================================
+   VARIABLES.CSS
+   Divyanshu Ventures Design System
+========================================================== */
+
+:root{
+
+    /* ==========================================
+       COLORS
+    ========================================== */
+
+    --color-primary:#0F172A;
+    --color-primary-light:#1E293B;
+
+    --color-secondary:#C8A45D;
+    --color-secondary-dark:#A8873E;
+
+    --color-accent:#2563EB;
+
+    --color-success:#16A34A;
+    --color-warning:#F59E0B;
+    --color-danger:#DC2626;
+
+    --color-background:#FFFFFF;
+    --color-surface:#F8FAFC;
+    --color-surface-dark:#E2E8F0;
+
+    --color-border:#E5E7EB;
+
+    --color-text:#334155;
+    --color-text-light:#64748B;
+    --color-heading:#0F172A;
+
+    --color-white:#FFFFFF;
+    --color-black:#000000;
+
+    /* ==========================================
+       GRADIENTS
+    ========================================== */
+
+    --gradient-primary:linear-gradient(
+        135deg,
+        #0F172A,
+        #1E293B
+    );
+
+    --gradient-secondary:linear-gradient(
+        135deg,
+        #D4AF37,
+        #B68D40
+    );
+
+    --gradient-light:linear-gradient(
+        135deg,
+        #F8FAFC,
+        #FFFFFF
+    );
+
+    /* ==========================================
+       TYPOGRAPHY
+    ========================================== */
+
+    --font-heading:'Poppins',sans-serif;
+    --font-body:'Inter',sans-serif;
+
+    --font-size-xs:.75rem;
+    --font-size-sm:.875rem;
+    --font-size-base:1rem;
+    --font-size-lg:1.125rem;
+    --font-size-xl:1.25rem;
+    --font-size-2xl:1.5rem;
+    --font-size-3xl:2rem;
+    --font-size-4xl:2.75rem;
+    --font-size-5xl:3.75rem;
+
+    --font-weight-light:300;
+    --font-weight-normal:400;
+    --font-weight-medium:500;
+    --font-weight-semibold:600;
+    --font-weight-bold:700;
+    --font-weight-extra-bold:800;
+
+    --line-height:1.7;
+    --line-height-heading:1.15;
+
+    /* ==========================================
+       SPACING
+    ========================================== */
+
+    --space-1:4px;
+    --space-2:8px;
+    --space-3:12px;
+    --space-4:16px;
+    --space-5:20px;
+    --space-6:24px;
+    --space-8:32px;
+    --space-10:40px;
+    --space-12:48px;
+    --space-16:64px;
+    --space-20:80px;
+    --space-24:96px;
+    --space-32:128px;
+
+    /* ==========================================
+       BORDER RADIUS
+    ========================================== */
+
+    --radius-sm:6px;
+    --radius-md:10px;
+    --radius-lg:16px;
+    --radius-xl:24px;
+    --radius-2xl:32px;
+    --radius-full:999px;
+
+    /* ==========================================
+       SHADOWS
+    ========================================== */
+
+    --shadow-sm:0 2px 8px rgba(15,23,42,.06);
+
+    --shadow-md:0 10px 30px rgba(15,23,42,.08);
+
+    --shadow-lg:0 20px 50px rgba(15,23,42,.12);
+
+    --shadow-xl:0 35px 80px rgba(15,23,42,.18);
+
+    /* ==========================================
+       TRANSITIONS
+    ========================================== */
+
+    --transition-fast:.25s ease;
+    --transition:.35s ease;
+    --transition-slow:.5s ease;
+
+    /* ==========================================
+       CONTAINER
+    ========================================== */
+
+    --container-width:1320px;
+
+    /* ==========================================
+       HEADER
+    ========================================== */
+
+    --header-height:90px;
+
+    /* ==========================================
+       Z-INDEX
+    ========================================== */
+
+    --z-dropdown:1000;
+    --z-sticky:1010;
+    --z-fixed:1020;
+    --z-modal:1100;
+    --z-loader:9999;
+
+}
